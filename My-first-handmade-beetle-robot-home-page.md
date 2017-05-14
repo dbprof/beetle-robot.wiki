@@ -8,3 +8,5 @@ My first handmade beetle robot on genuine Arduino
 My first ideas from: https://xakep.ru/2014/10/30/robots-arduino
 
 Codes from: https://github.com/beetle-ringo/arduino/tree/master/ir_ringo
+
+The robot is upgraded later with the Nano ATmega328 Mainboard ([AliExpress Link](https://ru.aliexpress.com/item/Nano-V3-0-Mini-USB-ATmega328-5V-16M-Micro-controller-Board-CH340G-For-Arduino-NEW/2031918927.html?spm=2114.13010608.0.0.WqjUPF))
