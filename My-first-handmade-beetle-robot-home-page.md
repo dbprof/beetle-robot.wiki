@@ -13,4 +13,6 @@ It's Amazing! It's Moving - https://youtu.be/ZaLLc3CBVZA
 
 The robot is upgraded later with the Nano ATmega328 Mainboard ([AliExpress Link](https://ru.aliexpress.com/item/Nano-V3-0-Mini-USB-ATmega328-5V-16M-Micro-controller-Board-CH340G-For-Arduino-NEW/2031918927.html?spm=2114.13010608.0.0.WqjUPF))
 
+One more video - https://youtu.be/iZjyi43MBV8
+
 New video - https://youtu.be/iZjyi43MBV8
